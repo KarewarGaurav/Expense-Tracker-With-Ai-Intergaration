@@ -122,6 +122,8 @@ export default async function AnalyticsPage() {
                   value: c.total,
                   color: c.color,
                 }))}
+                layout="vertical"
+                height={280}
               />
             </CardContent>
           </Card>
@@ -135,6 +137,8 @@ export default async function AnalyticsPage() {
               <MerchantBar
                 data={merchants.map((m) => ({ label: m.merchant, value: m.total }))}
                 color="#4f46e5"
+                layout="horizontal"
+                height={280}
               />
             </CardContent>
           </Card>
