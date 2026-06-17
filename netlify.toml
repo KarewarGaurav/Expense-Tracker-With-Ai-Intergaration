@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  # Next.js 15 requires Node 18.18+ — pin to an LTS for reproducible builds.
+  NODE_VERSION = "20"
+
+# Official Next.js runtime: handles App Router, server actions, route handlers,
+# middleware and image optimization on Netlify. Auto-installed by Netlify.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
